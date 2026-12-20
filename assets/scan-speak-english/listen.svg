@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280">
+<g stroke="#153d36" stroke-width="3" stroke-linejoin="round">
+<g transform="rotate(-9 220 150)"><rect x="61" y="50" width="312" height="190" rx="20" fill="#68c49b"/><rect x="51" y="40" width="312" height="190" rx="20" fill="#fffef5"/>
+<path stroke="#bccdc0" stroke-width="9" stroke-linecap="round" d="M85 80h165M85 190h223M245 136h80"/><rect x="77" y="106" width="151" height="58" rx="9" fill="#c5f7cd" stroke="none"/>
+<text x="89" y="147" font-family="Georgia,serif" font-size="42" fill="#103a30" stroke="none">garden</text></g>
+<path d="M210 161l67 36-30 8 16 32-15 8-18-34-20 23Z" fill="#ffc76b"/>
+<circle cx="355" cy="86" r="57" fill="#134f42"/><path d="M324 77h11l19-16v48l-19-15h-11z" stroke="#f7ffe8" fill="#f7ffe8"/><path d="M365 73q12 12 0 25m11-37q25 24 0 48" stroke="#f7ffe8" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M50 150H21m40 18-21 17m367-148 14-17m-2 37 24-4" fill="none" stroke-linecap="round"/></g></svg>

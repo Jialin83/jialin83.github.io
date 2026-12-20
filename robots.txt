@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jialin83.github.io/sitemap.xml
