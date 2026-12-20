@@ -83,3 +83,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}
 #contact .mail{display:inline-flex;align-items:center;min-height:44px}
 #contact p{margin-top:1.2em;font-size:.96rem}
 @media(max-width:540px){#contact .links{align-items:flex-start;flex-direction:column;gap:.25rem}}
+
+.prose pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:1rem;max-width:100%}
+.prose summary,.prose a,.date{overflow-wrap:anywhere}
